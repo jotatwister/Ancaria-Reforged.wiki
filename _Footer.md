@@ -1,0 +1,1 @@
+Ancaria Reforged · GPL-3.0 · No incluye archivos del juego / Contains no game files · [GitHub](https://github.com/jotatwister/Ancaria-Reforged) · [Nexus Mods](https://www.nexusmods.com/sacred/mods/77)
