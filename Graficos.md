@@ -14,13 +14,14 @@
 |---|---|
 | **Sin bordes** (recomendado) | Ventana a pantalla completa: cambias de programa al instante y no se minimiza. |
 | Ventana | Con marco, del tamaño que quieras. |
-| Completa | Pantalla exclusiva. Con Direct3D 11 sale y vuelve sola al cambiar de programa. |
+| Completa | Pantalla exclusiva, a la resolución de tu monitor. Se minimiza al cambiar de programa y vuelve sola. |
 
 ## Resolución y panorámico
 
 El juego se ve a **1366×768** (más mundo a los lados que los 1024×768 originales) y la interfaz se mantiene centrada
 en su tamaño original. Con *Ancho del juego = Monitor* se ajusta a la forma de tu pantalla: 16:9 → 1366,
-16:10 → 1229, 4:3 → 1024. Más de 1366 de ancho no es seguro: en monitores ultrapanorámicos queda con bandas.
+16:10 → 1229, 4:3 → 1024 y **21:9 → hasta 1840** (es el valor por defecto). Las pantallas 32:9 (doble ancho) se
+quedan en 1840 con bandas.
 
 **Resolución interna = Pantalla** dibuja a la resolución de tu monitor (1080p, 1440p, 4K): **la misma vista, más
 nítida**. *Juego* dibuja a 1366×768 y la estira; *1,5x* y *2x* son aún más nítidos pero cuestan más.

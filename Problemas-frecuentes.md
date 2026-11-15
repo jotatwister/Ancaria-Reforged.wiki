@@ -25,12 +25,19 @@ las tapa; si aún ves alguna, prueba 0.75, o baja el antialiasing.
 
 ## Bajones de FPS
 
-- En ciudades con el zoom alejado: sube la *Caché de objetos* en el menú F10.
+- En ciudades con el zoom alejado: sube la *Caché de objetos* en el menú de opciones.
 - En equipos modestos: baja el antialiasing y pon *Resolución interna = Juego*.
 
-## El menú F10 no se abre
+## No encuentro el menú de opciones
 
-Otra aplicación puede estar usando F10. Cambia la tecla en `[Menu] Key` (de F1 a F12) o desde la pestaña *Teclas*.
+Desde la 0.9.1 se abre con la opción **«Ancaria Reforged»** del menú principal o del menú de Escape (ya no con F10).
+Si quieres una tecla, ponla en la pestaña *Teclas* o en `[Menu] Key` (de F1 a F12). Si esas opciones no salen,
+comprueba `EscButton=1` y `MainButton=1` en `[Menu]`.
+
+## Los textos no caben o se ven raros
+
+Si has cambiado la letra o su tamaño, vuelve a `Text=juego`, `Title=juego` y `Size=11` en `[Fonts]` (o desde el menú)
+y reinicia el juego.
 
 ## Se ve borroso
 

@@ -3,7 +3,7 @@
 **Castellano**
 - [Inicio](Home)
 - [Instalación](Instalacion)
-- [Menú F10](Menu-F10)
+- [Menú de opciones](Menu-de-opciones)
 - [Funciones](Funciones)
 - [Gráficos](Graficos)
 - [Archivo de configuración](Archivo-de-configuracion)
@@ -14,7 +14,7 @@
 **English**
 - [Home](English)
 - [Installation](Installation)
-- [F10 Menu](F10-Menu)
+- [Options menu](Options-menu)
 - [Features](Features)
 - [Graphics](Graphics)
 - [Configuration file](Configuration-file)

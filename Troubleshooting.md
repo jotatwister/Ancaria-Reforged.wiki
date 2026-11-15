@@ -25,12 +25,19 @@ them; if you still see some, try 0.75, or lower the antialiasing.
 
 ## FPS drops
 
-- In towns when zoomed out: raise the *Object cache* in the F10 menu.
+- In towns when zoomed out: raise the *Object cache* in the options menu.
 - On modest PCs: lower the antialiasing and set *Internal resolution = Game*.
 
-## The F10 menu does not open
+## I can't find the options menu
 
-Another app may be using F10. Change the key in `[Menu] Key` (F1 to F12) or from the *Keys* tab.
+Since 0.9.1 it opens from the **"Ancaria Reforged"** option of the main menu or the Escape menu (no longer with F10).
+If you want a key, set it in the *Keys* tab or in `[Menu] Key` (F1 to F12). If those options do not appear, check
+`EscButton=1` and `MainButton=1` in `[Menu]`.
+
+## Texts do not fit or look odd
+
+If you changed the font or its size, go back to `Text=juego`, `Title=juego` and `Size=11` in `[Fonts]` (or from the
+menu) and restart the game.
 
 ## The image is blurry
 

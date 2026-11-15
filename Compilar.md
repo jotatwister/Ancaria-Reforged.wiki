@@ -37,5 +37,5 @@ Para probarlo, copia `ddraw.dll` y `src\SacredFix\SacredFix.ini` en la carpeta d
 | `src/SacredFix/Core` | Arranque, configuración, registro y utilidades de memoria |
 | `src/SacredFix/Patches` | Parches del ejecutable (panorámico, caché, nombres con Alt…) |
 | `src/SacredFix/Proxy` | La DLL que sustituye a `ddraw.dll`: interfaz, minimapa, buffos, teclas… |
-| `src/SacredFix/Proxy/D9` | El motor gráfico (Direct3D 11 y 9) y el menú F10 |
+| `src/SacredFix/Proxy/D9` | El motor gráfico (Direct3D 11 y 9) y el menú de opciones |
 | `src/SacredFix/Native` | `early.c` (punto de entrada nativo) y llamadas a Windows |

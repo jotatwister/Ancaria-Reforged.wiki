@@ -15,14 +15,15 @@
    - **Steam:** right-click Sacred Gold → *Manage* → *Browse local files*.
    - **GOG Galaxy:** click the game → *Manage installation* → *Show folder*.
 3. Copy **`ddraw.dll`** and **`SacredFix.ini`** there.
-4. Start the game. In game, press **F10** to open the options menu.
+4. Start the game. The options are under **"Ancaria Reforged"**, in the main menu and in the Escape menu.
 
 > If you had another `ddraw.dll` from a different fix (such as dgVoodoo or cnc-ddraw), remove it: there can only be one.
 
 ## Updating
 
 Replace **only `ddraw.dll`**. Keep your `SacredFix.ini`: new options that are not in it use their default value and
-can be changed from the F10 menu.
+can be changed from the options menu. With a 0.9.0 `SacredFix.ini`, F10 still opens the menu; to free it, clear the
+key in the *Keys* tab (Del).
 
 ## Uninstalling
 

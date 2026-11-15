@@ -36,7 +36,7 @@ To test it, copy `ddraw.dll` and `src\SacredFix\SacredFix.ini` into the game fol
 | `src/SacredFix/Core` | Startup, settings, log and memory utilities |
 | `src/SacredFix/Patches` | Executable patches (widescreen, cache, Alt names...) |
 | `src/SacredFix/Proxy` | The DLL that replaces `ddraw.dll`: interface, minimap, buffs, keys... |
-| `src/SacredFix/Proxy/D9` | The renderer (Direct3D 11 and 9) and the F10 menu |
+| `src/SacredFix/Proxy/D9` | The renderer (Direct3D 11 and 9) and the options menu |
 | `src/SacredFix/Native` | `early.c` (native entry point) and Windows calls |
 
 The code comments are in Spanish.

@@ -2,7 +2,7 @@
 
 # Archivo de configuración (SacredFix.ini)
 
-`SacredFix.ini` va junto a `Sacred.exe`. Casi todo se cambia desde el [Menú F10](Menu-F10); el archivo sirve para
+`SacredFix.ini` va junto a `Sacred.exe`. Casi todo se cambia desde el [Menú de opciones](Menu-de-opciones); el archivo sirve para
 lo demás. Si falta una línea, se usa su valor por defecto. 1 = activado, 0 = desactivado. Al cambiar algo desde el
 menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 
@@ -22,6 +22,9 @@ menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 | `FocusFix` | 1 | Evita el cuelgue al arrancar si Windows no deja la ventana en primer plano. |
 | `Widescreen` | 1 | Resolución panorámica. |
 | `ObjectCache` / `ObjectCacheSize` | 1 / 16384 | Caché de objetos más grande (el juego traía 4096). |
+| `LayeredTiles` / `LayeredTilesMax` | 1 / 16384 | Más baldosas con hierba y detalles por fotograma (el juego traía 1750): sin hierba lisa en los lados con pantallas anchas. |
+| `TrackEnemy` / `TrackEnemyLift` | 1 / 40 | El cursor se queda sobre el enemigo atacado (con *seguir al enemigo* del juego) y altura sobre sus pies. |
+| `GameFonts` | 1 | Letra y tamaño de los textos del juego (ver `[Fonts]`). |
 
 ## [Display]
 
@@ -41,13 +44,22 @@ menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Ajuste de color. |
 | `CloseGaps2D` | 0.5 | Con antialiasing, tapa juntas finas entre piezas del escenario 2D. |
 | `D3D9Videos` | 1 | 0 = se saltan los vídeos de inicio y las cinemáticas. |
-| `Width` / `Height` | 1366 / 768 | Tamaño de la imagen del juego; `Width=auto` según el monitor. |
+| `Width` / `Height` | auto / 768 | Tamaño de la imagen del juego; `auto` según el monitor (hasta 1840 en 21:9). |
 | `UiCenter`, `MenuBackground`, `PortraitsRight` | 1 | Interfaz centrada, fondos de menú a pantalla completa y retratos a la derecha. |
 | `Groups` | — | Partes del parche panorámico. No cambiar. |
 
 ## [Menu]
 
-`Enabled` (1), `Key` (F10, de F1 a F12) y `Language` (es o en).
+`Enabled` (1), `Key` (vacía = sin tecla; F1 a F12), `Language` (es o en), `EscButton` (1, opción en el menú de Escape)
+y `MainButton` (1, opción en el menú principal).
+
+## [Fonts]
+
+| Clave | Por defecto | Qué hace |
+|---|---|---|
+| `Text` | juego | Letra de los textos: `juego` (AntiquaSSK) o el nombre de una fuente instalada o de la carpeta `font`. |
+| `Title` | juego | Letra de títulos, botones y menús: `juego` (Carolingia) o el nombre de una fuente. |
+| `Size` | 11 | Tamaño de todas las letras del juego, de 8 a 14 (11 = original). |
 
 ## [Fps], [MiniMap], [Buffs]
 
@@ -66,7 +78,8 @@ tiempo un buff concreto.
 
 ## [Items] y [Hud]
 
-`AltToggle` (1), `MinQuality` (0 a 3), `HeroInfo` (1) y `Quests` (1). Ver [Funciones](Funciones).
+`AltToggle` (1), `MinQuality` (0 a 3), `Compare` (1, comparar con lo equipado), `AutoGold` (1, oro al pasar),
+`HeroInfo` (1) y `Quests` (1). Ver [Funciones](Funciones).
 
 ## [Debug]
 

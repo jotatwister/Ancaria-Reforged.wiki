@@ -2,12 +2,13 @@
 
 # Funciones
 
-Todas se activan, desactivan y ajustan en el [Menú F10](Menu-F10).
+Todas se activan, desactivan y ajustan en el [Menú de opciones](Menu-de-opciones).
 
 ## Minimapa
 
 Un minimapa redondo siempre visible en la esquina superior izquierda, con su propio zoom. El mapa del tabulador
-sigue funcionando como siempre. Se oculta en escenas cinemáticas y con ventanas que tapan el mundo.
+sigue funcionando como siempre. Se oculta en escenas cinemáticas, con ventanas que tapan el mundo y con el inventario,
+el comerciante u otra ventana de la izquierda abiertos (igual que la lista de misiones).
 
 ## Buffos activos
 
@@ -34,6 +35,28 @@ secundarias en azul. Las completadas y fallidas no salen. Los textos son los del
   (raros) o solo verdes y dorados (set y únicos). El oro se ve siempre.
 - Alt+Tab, Alt+F4 o Alt+clic no cuentan como toque.
 
+## Comparar objetos
+
+Al pasar el ratón por un objeto (mochila, cofre, comerciante, herrero, intercambio…), junto a su ficha aparece la del
+objeto que llevas **equipado** en ese hueco, hecha por el propio juego y marcada con «Equipado» en dorado. Con anillos o
+armas salen las dos equipadas. Si no llevas nada en ese hueco, o el objeto ya está equipado, no sale nada.
+
+## Recoger el oro al pasar
+
+El oro se recoge solo al pasar a su lado, sin agacharse ni hacer clic. El resto de objetos se recoge como siempre.
+Solo en partida individual: en red el juego no lo permite.
+
+## El cursor sobre el enemigo
+
+Con la opción del juego *seguir al enemigo* activada, al atacar a un enemigo el cursor se queda sobre él mientras te
+acercas, aunque se mueva (el juego original solo compensaba la cámara y el cursor se quedaba atrás).
+
+## Letra y tamaño
+
+En la pestaña *Juego* se elige el tipo de letra de los textos y de los títulos (cualquiera instalada en Windows, o un
+`.ttf`/`.otf` copiado en la carpeta `font` del juego) y su tamaño, de 8 a 14 (11 es el original). Cambia todos los
+textos del juego y los del mod. Se aplica al reiniciar. Con tamaños grandes, algún texto puede no caber en su recuadro.
+
 ## Autocast
 
 Las teclas de las artes de combate (**6 a 0**) lanzan el arte al momento hacia el cursor, sin tener que seleccionarlo
@@ -47,7 +70,8 @@ del cursor.
 ## Teclas
 
 En la pestaña *Teclas* del menú se reasignan los atajos de la partida sin conexión, y también la tecla del menú.
-Por ejemplo, para tener las artes en 1 a 5 y las armas en F1 a F5. El cambio se aplica al momento.
+Por ejemplo, para tener las artes en 1 a 5 y las armas en F1 a F5. El cambio se aplica al momento. El menú no tiene
+tecla por defecto (se abre desde los menús del juego), pero se le puede poner una.
 
 ## Ventana y Alt+Tab
 

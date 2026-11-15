@@ -14,13 +14,13 @@
 |---|---|
 | **Borderless** (recommended) | A full-screen window: switch apps instantly and it does not minimise. |
 | Window | With a frame, any size you like. |
-| Fullscreen | Exclusive mode. With Direct3D 11 it leaves and comes back by itself when you switch apps. |
+| Fullscreen | Exclusive mode, at your monitor's resolution. It minimises when you switch apps and comes back by itself. |
 
 ## Resolution and widescreen
 
 The game is shown at **1366×768** (more of the world on the sides than the original 1024×768) and the interface stays
 centred at its original size. With *Game width = Monitor* it adapts to your screen's shape: 16:9 → 1366,
-16:10 → 1229, 4:3 → 1024. More than 1366 wide is not safe: ultrawide monitors get bars.
+16:10 → 1229, 4:3 → 1024 and **21:9 → up to 1840** (the default). 32:9 (double-wide) screens stay at 1840 with bars.
 
 **Internal resolution = Screen** renders at your monitor's resolution (1080p, 1440p, 4K): **the same view, sharper**.
 *Game* renders at 1366×768 and stretches it; *1.5x* and *2x* are even sharper but cost more.

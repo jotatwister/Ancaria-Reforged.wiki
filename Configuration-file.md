@@ -2,7 +2,7 @@
 
 # Configuration file (SacredFix.ini)
 
-`SacredFix.ini` sits next to `Sacred.exe`. Almost everything can be changed from the [F10 Menu](F10-Menu); the file is
+`SacredFix.ini` sits next to `Sacred.exe`. Almost everything can be changed from the [Options menu](Options-menu); the file is
 for the rest. If a line is missing, its default value is used. 1 = on, 0 = off. The comments inside the file are in
 Spanish; this page explains them. The first time you change something from the menu, a copy is saved as
 `SacredFix.ini.original`.
@@ -23,6 +23,9 @@ Spanish; this page explains them. The first time you change something from the m
 | `FocusFix` | 1 | Avoids the startup hang when Windows does not bring the window to the front. |
 | `Widescreen` | 1 | Widescreen resolution. |
 | `ObjectCache` / `ObjectCacheSize` | 1 / 16384 | Bigger object cache (the game had 4096). |
+| `LayeredTiles` / `LayeredTilesMax` | 1 / 16384 | More tiles with grass and details per frame (the game had 1750): no flat grass on the sides of wide screens. |
+| `TrackEnemy` / `TrackEnemyLift` | 1 / 40 | The cursor stays on the attacked enemy (with the game's *follow enemy*) and its height above the feet. |
+| `GameFonts` | 1 | Font and size of the game's texts (see `[Fonts]`). |
 
 ## [Display]
 
@@ -42,13 +45,22 @@ Spanish; this page explains them. The first time you change something from the m
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Colour adjustment. |
 | `CloseGaps2D` | 0.5 | With antialiasing, covers thin seams between 2D scenery pieces. |
 | `D3D9Videos` | 1 | 0 = skips the intro videos and cutscenes. |
-| `Width` / `Height` | 1366 / 768 | Game image size; `Width=auto` from the monitor. |
+| `Width` / `Height` | auto / 768 | Game image size; `auto` from the monitor (up to 1840 on 21:9). |
 | `UiCenter`, `MenuBackground`, `PortraitsRight` | 1 | Centred interface, full-screen menu backgrounds and portraits on the right. |
 | `Groups` | — | Parts of the widescreen patch. Do not change. |
 
 ## [Menu]
 
-`Enabled` (1), `Key` (F10, from F1 to F12) and `Language` (es or en).
+`Enabled` (1), `Key` (empty = no key; F1 to F12), `Language` (es or en), `EscButton` (1, option in the Escape menu)
+and `MainButton` (1, option in the main menu).
+
+## [Fonts]
+
+| Key | Default | What it does |
+|---|---|---|
+| `Text` | juego | Text font: `juego` (AntiquaSSK) or the name of an installed font or one from the `font` folder. |
+| `Title` | juego | Font for titles, buttons and menus: `juego` (Carolingia) or the name of a font. |
+| `Size` | 11 | Size of all the game's fonts, from 8 to 14 (11 = original). |
 
 ## [Fps], [MiniMap], [Buffs]
 
@@ -66,7 +78,8 @@ Enabling, position, size and look of the FPS counter, the minimap and the buffs.
 
 ## [Items] and [Hud]
 
-`AltToggle` (1), `MinQuality` (0 to 3), `HeroInfo` (1) and `Quests` (1). See [Features](Features).
+`AltToggle` (1), `MinQuality` (0 to 3), `Compare` (1, compare with equipped), `AutoGold` (1, gold on the way),
+`HeroInfo` (1) and `Quests` (1). See [Features](Features).
 
 ## [Debug]
 

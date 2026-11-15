@@ -2,6 +2,19 @@
 
 # Versiones
 
+## 0.9.1 (beta)
+
+**Novedades**
+- **Comparar objetos:** junto a la ficha de un objeto, la del que llevas equipado en ese hueco, marcada «Equipado».
+- **Oro al pasar:** se recoge solo, sin agacharse ni hacer clic (solo partida individual).
+- **Cursor sobre el enemigo** atacado mientras te acercas (con *seguir al enemigo* del juego).
+- **Opción «Ancaria Reforged» en el menú principal y en el de Escape.** F10 queda libre (se puede poner una tecla).
+- **Letra a elegir** para textos y títulos del juego y del mod, con tamaño de 8 a 14.
+- **Ultrapanorámico 21:9:** el ancho «Monitor» llega a 1840 y es el valor por defecto; arreglada la hierba lisa en los
+  lados de las pantallas anchas.
+- **Pantalla completa exclusiva con Direct3D 9:** ya no se cierra al arrancar; usa la resolución del monitor.
+- El minimapa y las misiones se ocultan con el inventario, el comerciante u otra ventana de la izquierda abiertos.
+
 ## 0.9.0 (beta) — primera versión pública
 
 **Motor e imagen**
