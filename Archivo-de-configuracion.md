@@ -40,6 +40,7 @@ menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 | `Anisotropy` | 16 | Filtrado anisótropo: 0, 2, 4, 8 o 16. |
 | `AlphaToCoverage` | 1 | Bordes suaves en pelo y hojas (con antialiasing). |
 | `Sharpen` | 0.4 | Enfoque, de 0 a 1. |
+| `FontSharp` | 1 | Letras del juego nítidas a la resolución de la pantalla (con d3d11): 0 = como antes, 1 = máximo. |
 | `PixelLighting` | 1 | Luz por píxel en lo 3D. |
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Ajuste de color. |
 | `CloseGaps2D` | 0.5 | Con antialiasing, tapa juntas finas entre piezas del escenario 2D. |
@@ -60,6 +61,13 @@ y `MainButton` (1, opción en el menú principal).
 | `Text` | juego | Letra de los textos: `juego` (AntiquaSSK) o el nombre de una fuente instalada o de la carpeta `font`. |
 | `Title` | juego | Letra de títulos, botones y menús: `juego` (Carolingia) o el nombre de una fuente. |
 | `Size` | 11 | Tamaño de todas las letras del juego, de 8 a 14 (11 = original). |
+
+## [Language]
+
+| Clave | Por defecto | Qué hace |
+|---|---|---|
+| `Game` | juego | Idioma de los textos del juego: `juego` o un código (SP, DE, FR, IT, PL, HU, RU, CZ…) con su `scripts\<código>\global.res`. |
+| `Voices` | juego | Idioma de las voces: `juego` o un código con su `pak\<código>\sound.pak`. |
 
 ## [Fps], [MiniMap], [Buffs]
 

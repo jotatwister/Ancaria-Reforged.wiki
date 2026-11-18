@@ -41,6 +41,7 @@ Spanish; this page explains them. The first time you change something from the m
 | `Anisotropy` | 16 | Anisotropic filtering: 0, 2, 4, 8 or 16. |
 | `AlphaToCoverage` | 1 | Smooth edges on hair and leaves (with antialiasing). |
 | `Sharpen` | 0.4 | Sharpening, 0 to 1. |
+| `FontSharp` | 1 | Sharp game text at your screen's resolution (with d3d11): 0 = as before, 1 = maximum. |
 | `PixelLighting` | 1 | Per-pixel lighting in 3D. |
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Colour adjustment. |
 | `CloseGaps2D` | 0.5 | With antialiasing, covers thin seams between 2D scenery pieces. |
@@ -61,6 +62,13 @@ and `MainButton` (1, option in the main menu).
 | `Text` | juego | Text font: `juego` (AntiquaSSK) or the name of an installed font or one from the `font` folder. |
 | `Title` | juego | Font for titles, buttons and menus: `juego` (Carolingia) or the name of a font. |
 | `Size` | 11 | Size of all the game's fonts, from 8 to 14 (11 = original). |
+
+## [Language]
+
+| Key | Default | What it does |
+|---|---|---|
+| `Game` | juego | Language of the game's texts: `juego` or a code (SP, DE, FR, IT, PL, HU, RU, CZ…) with its `scripts\<code>\global.res`. |
+| `Voices` | juego | Language of the voices: `juego` or a code with its `pak\<code>\sound.pak`. |
 
 ## [Fps], [MiniMap], [Buffs]
 

@@ -2,6 +2,16 @@
 
 # Versiones
 
+## 0.9.2 (beta)
+
+**Novedades**
+- **Textos del juego en otro idioma:** con el `global.res` de otra versión del juego (o de un *language pack*) en
+  `scripts\<código>\global.res`. La versión de Steam/GOG llevaba el inglés dentro y no hacía caso a otros idiomas.
+- **Voces en otro idioma:** con el `sound.pak` de otra versión en `pak\<código>\sound.pak`, sin tocar el original.
+- **Letras nítidas:** las letras del juego se pintan a la resolución de la pantalla en lugar de estirarse.
+- **Arreglado:** rayitas sueltas junto a las letras y bajadas de FPS con fuentes de símbolos muy anchos (como la del checo).
+- «Level», «Survival Bonus» y «Current» usan los textos del juego, así que siguen su idioma.
+
 ## 0.9.1 (beta)
 
 **Novedades**

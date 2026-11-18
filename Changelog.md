@@ -2,6 +2,16 @@
 
 # Changelog
 
+## 0.9.2 (beta)
+
+**What's new**
+- **Game texts in another language:** with the `global.res` of another version of the game (or of a language pack) in
+  `scripts\<code>\global.res`. The Steam/GOG version had English built in and ignored other languages.
+- **Voices in another language:** with the `sound.pak` of another version in `pak\<code>\sound.pak`, leaving the original untouched.
+- **Sharp text:** the game's letters are drawn at your screen's resolution instead of being stretched.
+- **Fixed:** stray dashes next to the letters and FPS drops with fonts that have very wide symbols (such as the one for Czech).
+- "Level", "Survival Bonus" and "Current" use the game's own texts, so they follow its language.
+
 ## 0.9.1 (beta)
 
 **What's new**

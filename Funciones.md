@@ -57,6 +57,16 @@ En la pestaña *Juego* se elige el tipo de letra de los textos y de los títulos
 `.ttf`/`.otf` copiado en la carpeta `font` del juego) y su tamaño, de 8 a 14 (11 es el original). Cambia todos los
 textos del juego y los del mod. Se aplica al reiniciar. Con tamaños grandes, algún texto puede no caber en su recuadro.
 
+## Idioma de los textos y de las voces
+
+La versión de Steam/GOG solo trae el inglés. Con los archivos de otra versión del juego (o de un *language pack*):
+- **Textos:** copia su `global.res` en `scripts\<código>\global.res` (SP castellano, DE alemán, FR, IT, PL, HU, RU, CZ…).
+- **Voces:** copia su `sound.pak` en `pak\<código>\sound.pak`, sin sustituir el original.
+
+Luego elige *Idioma del juego* y *Voces del juego* en la pestaña *Juego* y reinicia. Se pueden mezclar (por ejemplo,
+textos en checo con voces en inglés). El mod no incluye ningún archivo del juego. Las fuentes del juego no tienen todas
+las letras de algunos idiomas (ě, č, ř…): Windows pone otra parecida; si prefieres, elige una en *Letra del texto*.
+
 ## Autocast
 
 Las teclas de las artes de combate (**6 a 0**) lanzan el arte al momento hacia el cursor, sin tener que seleccionarlo

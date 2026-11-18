@@ -57,6 +57,16 @@ The *Game* tab picks the font for texts and for titles (any font installed in Wi
 the game's `font` folder) and its size, from 8 to 14 (11 is the original). It changes all the game's and the mod's
 texts. It applies after restarting. With big sizes, some text may not fit its box.
 
+## Language of texts and voices
+
+The Steam/GOG version only ships English. With the files of another version of the game (or of a language pack):
+- **Texts:** copy its `global.res` to `scripts\<code>\global.res` (SP Spanish, DE German, FR, IT, PL, HU, RU, CZ…).
+- **Voices:** copy its `sound.pak` to `pak\<code>\sound.pak`, without replacing the original.
+
+Then choose *Game language* and *Game voices* in the *Game* tab and restart. They can be mixed (for example, Czech
+texts with English voices). The mod does not include any game file. The game's fonts lack some letters of a few
+languages (ě, č, ř…): Windows uses a similar font instead; if you prefer, pick one under *Text font*.
+
 ## Autocast
 
 The combat art keys (**6 to 0**) cast the art at once towards the cursor, without selecting it and pressing the right
