@@ -2,6 +2,13 @@
 
 # Versiones
 
+## 0.9.3 (beta)
+
+**Arreglos**
+- **Montar a caballo con el panorámico:** antes la imagen parpadeaba y el héroe se quedaba al lado del caballo. El juego
+  vuelve a calcular con su proyección original y solo la imagen se dibuja en panorámico (16:9, 16:10 y 21:9; Direct3D 11 y 9).
+- **El cursor sigue al enemigo también con armas a distancia**, también entre disparo y disparo; si mueves el ratón, deja de seguirlo.
+
 ## 0.9.2 (beta)
 
 **Novedades**

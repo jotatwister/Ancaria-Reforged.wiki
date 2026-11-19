@@ -6,7 +6,7 @@ Mod para **Sacred Gold** (versión 2.0.2.28 en inglés, de Steam o de GOG) que s
 `ddraw.dll`. Moderniza el juego sin tocar sus archivos: motor gráfico nuevo, panorámico, arreglos de estabilidad y
 mejoras de interfaz, todo configurable desde un menú dentro del propio juego.
 
-> **Versión actual: 0.9.2 (beta).** Se ha probado a fondo con la versión de Steam en un equipo. La de GOG es la misma
+> **Versión actual: 0.9.3 (beta).** Se ha probado a fondo con la versión de Steam en un equipo. La de GOG es la misma
 > compilación del juego y debería funcionar, pero aún no se ha probado. Si encuentras un fallo, mira
 > [Problemas frecuentes](Problemas-frecuentes).
 

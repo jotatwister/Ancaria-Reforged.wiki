@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.9.3 (beta)
+
+**Fixes**
+- **Mounting the horse with widescreen:** the screen used to flicker and the hero stayed next to the horse. The game now
+  calculates with its original projection and only the image is drawn in widescreen (16:9, 16:10 and 21:9; Direct3D 11 and 9).
+- **The cursor follows the enemy with ranged weapons too**, also between shots; if you move the mouse, it stops following.
+
 ## 0.9.2 (beta)
 
 **What's new**
