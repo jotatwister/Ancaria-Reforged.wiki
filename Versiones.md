@@ -2,6 +2,13 @@
 
 # Versiones
 
+## 0.9.4 (beta)
+
+**Arreglos**
+- **Cierre con el zoom alejado junto a mucha agua** (puente de Silver Creek, costas) con el panorámico: la lista de
+  baldosas de agua visibles del juego solo tenía sitio para 1750 y nunca se comprobaba. Ahora tiene muchas más y un tope
+  (`WaterTiles`, `WaterTilesMax`). Probado en 16:9 y 21:9.
+
 ## 0.9.3 (beta)
 
 **Arreglos**

@@ -24,6 +24,7 @@ Spanish; this page explains them. The first time you change something from the m
 | `Widescreen` | 1 | Widescreen resolution. |
 | `ObjectCache` / `ObjectCacheSize` | 1 / 16384 | Bigger object cache (the game had 4096). |
 | `LayeredTiles` / `LayeredTilesMax` | 1 / 16384 | More tiles with grass and details per frame (the game had 1750): no flat grass on the sides of wide screens. |
+| `WaterTiles` / `WaterTilesMax` | 1 / 16384 | More water tiles per frame, with a limit (the game had 1750 and never checked): no crashes when zoomed out near large bodies of water. |
 | `TrackEnemy` / `TrackEnemyLift` | 1 / 40 | The cursor stays on the attacked enemy (with the game's *follow enemy*) and its height above the feet. |
 | `GameFonts` | 1 | Font and size of the game's texts (see `[Fonts]`). |
 

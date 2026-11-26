@@ -23,6 +23,7 @@ menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 | `Widescreen` | 1 | Resolución panorámica. |
 | `ObjectCache` / `ObjectCacheSize` | 1 / 16384 | Caché de objetos más grande (el juego traía 4096). |
 | `LayeredTiles` / `LayeredTilesMax` | 1 / 16384 | Más baldosas con hierba y detalles por fotograma (el juego traía 1750): sin hierba lisa en los lados con pantallas anchas. |
+| `WaterTiles` / `WaterTilesMax` | 1 / 16384 | Más baldosas de agua por fotograma y con tope (el juego traía 1750 sin comprobar): sin cierres con el zoom alejado junto a mucha agua. |
 | `TrackEnemy` / `TrackEnemyLift` | 1 / 40 | El cursor se queda sobre el enemigo atacado (con *seguir al enemigo* del juego) y altura sobre sus pies. |
 | `GameFonts` | 1 | Letra y tamaño de los textos del juego (ver `[Fonts]`). |
 

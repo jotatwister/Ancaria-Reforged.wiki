@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.9.4 (beta)
+
+**Fixes**
+- **Crash when zoomed out near large bodies of water** (Silver Creek bridge, coasts) with widescreen: the game's list of
+  visible water tiles only had room for 1750 and was never checked. It now has room for many more and a limit
+  (`WaterTiles`, `WaterTilesMax`). Tested at 16:9 and 21:9.
+
 ## 0.9.3 (beta)
 
 **Fixes**
