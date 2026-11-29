@@ -88,7 +88,7 @@ tiempo un buff concreto.
 ## [Items] y [Hud]
 
 `AltToggle` (1), `MinQuality` (0 a 3), `Compare` (1, comparar con lo equipado), `AutoGold` (1, oro al pasar),
-`HeroInfo` (1) y `Quests` (1). Ver [Funciones](Funciones).
+`HeroInfo` (1), `PotionCount` (1, pociones que quedan sobre sus botones) y `Quests` (1). Ver [Funciones](Funciones).
 
 ## [Debug]
 

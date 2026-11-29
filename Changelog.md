@@ -2,6 +2,16 @@
 
 # Changelog
 
+## 0.9.5 (beta)
+
+**Fixes**
+- **Game texts in your language work again:** the 0.9.4 download was built without part of the mod and the game
+  stayed in English.
+
+**New**
+- **Potion counter** on each potion button of the bar (`[Hud] PotionCount`).
+- **Potion effects in the buff bar:** Mentor potion and Undead Bane potion, with their icon and remaining time.
+
 ## 0.9.4 (beta)
 
 **Fixes**

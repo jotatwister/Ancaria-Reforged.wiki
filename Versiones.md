@@ -2,6 +2,16 @@
 
 # Versiones
 
+## 0.9.5 (beta)
+
+**Arreglos**
+- **Los textos del juego en tu idioma vuelven a funcionar:** la descarga de la 0.9.4 se compiló sin una parte del mod
+  y el juego se quedaba en inglés.
+
+**Novedades**
+- **Contador de pociones** sobre cada botón de poción de la barra (`[Hud] PotionCount`).
+- **Efectos de pociones en la barra de buffos:** poción del mentor y de muerte de no muertos, con su icono y su tiempo.
+
 ## 0.9.4 (beta)
 
 **Arreglos**

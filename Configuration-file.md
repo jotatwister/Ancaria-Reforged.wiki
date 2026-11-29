@@ -88,7 +88,7 @@ Enabling, position, size and look of the FPS counter, the minimap and the buffs.
 ## [Items] and [Hud]
 
 `AltToggle` (1), `MinQuality` (0 to 3), `Compare` (1, compare with equipped), `AutoGold` (1, gold on the way),
-`HeroInfo` (1) and `Quests` (1). See [Features](Features).
+`HeroInfo` (1), `PotionCount` (1, potions left on their buttons) and `Quests` (1). See [Features](Features).
 
 ## [Debug]
 

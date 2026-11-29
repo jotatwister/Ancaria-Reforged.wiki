@@ -16,6 +16,11 @@ Next to the hero's portrait you see the icons of active effects (buffs, auras an
 the time left. Only arts and spells that have a duration in the game are shown; time only runs while you play, not
 while paused. Summons are not shown, because the game does not tell when they die.
 
+## Potions
+
+Each potion button of the bar shows how many of that kind you have left in the inventory; nothing is shown when you
+have none. The Mentor potion and the Undead Bane potion also appear in the buff bar, with their icon and remaining time.
+
 ## Level and survival bonus
 
 To the left of the portrait you see the hero's **level** and **survival bonus**, calculated exactly as in the character

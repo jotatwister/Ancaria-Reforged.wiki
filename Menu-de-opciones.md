@@ -39,6 +39,7 @@ reiniciar el juego.
 | Minimapa siempre visible | Minimapa redondo en la esquina. Tamaño \* y zoom \* aparte. |
 | Buffos junto al retrato | Iconos de los efectos activos con su tiempo. Tamaño aparte. |
 | Nivel y supervivencia | Nivel y bonus de supervivencia junto al retrato. |
+| Contador de pociones | Cuántas pociones te quedan de cada tipo, sobre sus botones de la barra. |
 | Misiones a la izquierda | Misiones activas con su objetivo, bajo el minimapa. |
 | Fijar con un toque de Alt | Un toque corto de Alt deja fijos los nombres del botín. |
 | Nombres fijos: mostrar | Todo, Desde azules, Desde amarillos o Verdes y dorados. |

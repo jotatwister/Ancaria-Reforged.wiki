@@ -39,6 +39,7 @@ close. Changes are saved automatically to `SacredFix.ini`. Options marked with *
 | Always-on minimap | Round minimap in the corner. Size \* and zoom \* separately. |
 | Buffs by the portrait | Active effect icons with their time. Size separately. |
 | Level and survival | Level and survival bonus by the portrait. |
+| Potion counter | How many potions of each kind you have left, on their buttons of the bar. |
 | Quests on the left | Active quests with their objective, below the minimap. |
 | Tap Alt to pin | A short tap of Alt pins the loot names. |
 | Pinned names: show | All, Blue and up, Yellow and up, or Green and gold. |

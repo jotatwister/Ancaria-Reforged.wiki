@@ -16,6 +16,12 @@ Junto al retrato del héroe aparecen los iconos de los efectos activos (refuerzo
 velo que muestra el tiempo que les queda. Solo salen las artes y hechizos que tienen duración en el juego; el tiempo
 corre solo mientras juegas, no en pausa. Las invocaciones no se muestran, porque el juego no indica cuándo mueren.
 
+## Pociones
+
+Sobre cada botón de poción de la barra sale cuántas te quedan de ese tipo en el inventario; si no queda ninguna, no
+sale nada. La poción del mentor y la de muerte de no muertos aparecen además en la barra de buffos, con su icono y el
+tiempo que les queda.
+
 ## Nivel y bonus de supervivencia
 
 A la izquierda del retrato se ven el **nivel** del héroe y su **bonus de supervivencia**, calculados igual que en la
