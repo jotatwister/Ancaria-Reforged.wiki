@@ -2,6 +2,23 @@
 
 # Versiones
 
+## 0.9.6 (beta)
+
+**Arreglos**
+- **Los vídeos ya no salen en negro:** el mod los reproduce con su propio reproductor (Media Foundation) en lugar del
+  del juego (DirectShow), que en muchos equipos dejaba la pantalla en negro o el vídeo de inicio encima de la barra de
+  carga (`[Display] VideoPlayer`).
+- **Diario y artes sin juntas ni marcos:** las juntas en cruz del pergamino del diario, los marcos alrededor de los
+  iconos de las artes y algunas rayitas ya no salen, con cualquier configuración (con o sin antialiasing, con cualquier
+  resolución).
+- **Menos cierres:** cierres al azar dentro del controlador gráfico; el juego usa el motor desde varios hilos a la vez
+  y ahora se ordenan.
+- **Marcador de la brújula en el mapa grande:** al pulsar la chincheta ya no salen botones repetidos ni una vista negra,
+  y se puede poner el marcador.
+
+**Novedades**
+- **Misión seguida resaltada** en la lista de misiones: sale justo después de las principales, con un fondo dorado.
+
 ## 0.9.5 (beta)
 
 **Arreglos**

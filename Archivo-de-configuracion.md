@@ -46,6 +46,7 @@ menú por primera vez se guarda una copia, `SacredFix.ini.original`.
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Ajuste de color. |
 | `CloseGaps2D` | 0.5 | Con antialiasing, tapa juntas finas entre piezas del escenario 2D. |
 | `D3D9Videos` | 1 | 0 = se saltan los vídeos de inicio y las cinemáticas. |
+| `VideoPlayer` | 1 | 1 = el mod reproduce los vídeos (Media Foundation); 0 = los reproduce el juego (DirectShow). |
 | `Width` / `Height` | auto / 768 | Tamaño de la imagen del juego; `auto` según el monitor (hasta 1840 en 21:9). |
 | `UiCenter`, `MenuBackground`, `PortraitsRight` | 1 | Interfaz centrada, fondos de menú a pantalla completa y retratos a la derecha. |
 | `Groups` | — | Partes del parche panorámico. No cambiar. |

@@ -2,6 +2,22 @@
 
 # Changelog
 
+## 0.9.6 (beta)
+
+**Fixes**
+- **Videos no longer stay black:** the mod plays them with its own player (Media Foundation) instead of the game's
+  (DirectShow), which left a black screen on many PCs, or the intro video over the loading bar
+  (`[Display] VideoPlayer`).
+- **Quest log and arts without seams or frames:** the cross-shaped seams on the quest log parchment, the frames around
+  the art icons and some small lines are gone, with any settings (with or without antialiasing, at any resolution).
+- **Fewer crashes:** random crashes inside the graphics driver; the game uses the renderer from several threads at
+  once, and the calls are now serialised.
+- **Compass marker on the world map:** pressing the pin no longer shows duplicated buttons or a black zoomed view, and
+  you can place the marker.
+
+**New**
+- **Followed quest highlighted** in the quest list: shown right after the main quests, with a golden background.
+
 ## 0.9.5 (beta)
 
 **Fixes**

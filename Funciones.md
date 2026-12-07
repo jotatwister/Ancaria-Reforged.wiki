@@ -30,7 +30,8 @@ ficha del personaje, sin tener que abrirla.
 ## Misiones activas
 
 Debajo del minimapa, el **título y el objetivo actual** de cada misión en curso: las principales en dorado y las
-secundarias en azul. Las completadas y fallidas no salen. Los textos son los del juego, en su idioma.
+secundarias en azul. La que sigue la brújula (la que marcas en el diario) sale justo después de las principales,
+con un fondo dorado. Las completadas y fallidas no salen. Los textos son los del juego, en su idioma.
 
 ## Nombres del botín con Alt
 

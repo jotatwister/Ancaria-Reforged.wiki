@@ -6,7 +6,7 @@ A mod for **Sacred Gold** (English version 2.0.2.28, from Steam or GOG) installe
 It modernises the game without touching its files: a new renderer, widescreen, stability fixes and interface
 improvements, all configurable from a menu inside the game.
 
-> **Current version: 0.9.5 (beta).** Tested thoroughly with the Steam version on one PC. The GOG version is the same
+> **Current version: 0.9.6 (beta).** Tested thoroughly with the Steam version on one PC. The GOG version is the same
 > build of the game and should work, but it has not been tested yet. If something goes wrong, see
 > [Troubleshooting](Troubleshooting).
 

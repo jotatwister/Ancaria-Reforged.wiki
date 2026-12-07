@@ -47,6 +47,7 @@ Spanish; this page explains them. The first time you change something from the m
 | `Gamma` / `Contrast` / `Brightness` / `Saturation` | 1 / 1 / 0 / 1 | Colour adjustment. |
 | `CloseGaps2D` | 0.5 | With antialiasing, covers thin seams between 2D scenery pieces. |
 | `D3D9Videos` | 1 | 0 = skips the intro videos and cutscenes. |
+| `VideoPlayer` | 1 | 1 = the mod plays the videos (Media Foundation); 0 = the game plays them (DirectShow). |
 | `Width` / `Height` | auto / 768 | Game image size; `auto` from the monitor (up to 1840 on 21:9). |
 | `UiCenter`, `MenuBackground`, `PortraitsRight` | 1 | Centred interface, full-screen menu backgrounds and portraits on the right. |
 | `Groups` | — | Parts of the widescreen patch. Do not change. |

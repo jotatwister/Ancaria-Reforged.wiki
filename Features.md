@@ -29,7 +29,8 @@ sheet, without opening it.
 ## Active quests
 
 Below the minimap, the **title and current objective** of each quest in progress: main quests in gold and side quests
-in blue. Completed and failed quests are not shown. The texts are the game's, in its language.
+in blue. The one the compass follows (the one you mark in the quest log) comes right after the main quests, with a
+golden background. Completed and failed quests are not shown. The texts are the game's, in its language.
 
 ## Loot names with Alt
 
